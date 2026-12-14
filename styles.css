@@ -692,6 +692,15 @@ html {
     transform: scalex(1);
 }
 
+.home_text{
+    padding: 20px;
+    font-size: clamp(20px, 3vw, 40px);
+    text-align: center;
+}
+
+.home_btext{
+
+}
 
 /*-Mobile----------------------------------------------------*/
 @media (max-width: 600px) {
